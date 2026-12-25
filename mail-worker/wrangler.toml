@@ -8,8 +8,8 @@ enabled = true
 
 [[d1_databases]]
 binding = "db"			#d1数据库绑定名默认不可修改
-database_name = "mail"		#d1数据库名字
-database_id = "b8e96e32-d5e8-4966-93cb-191c8b7f1397"		#d1数据库id
+database_name = "email"		#d1数据库名字
+database_id = "8ca13836-4748-4ec1-bda1-8446a6a74e9e"		#d1数据库id
 
 [[kv_namespaces]]
 binding = "kv"			#kv绑定名默认不可修改
